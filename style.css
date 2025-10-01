@@ -1,0 +1,42 @@
+:root{
+    --warna-hijau:#048853
+}
+body{
+    font-family: "Poppins";
+    background-color: #048853;
+}
+
+.navbar-brand{
+    font-size: 20px;
+    font-weight: 700;
+}
+.navv-link{
+    font-size: 16px;
+    font-weight: 400;
+}
+.nav-link.active{
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.btn-masuk:hover{
+    width: 133px;
+    height: 40px;
+    background-color: #fff;
+    border: none;
+    color: var(--warna-hijau);
+    box-shadow: black;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.btn-daftar{
+     width: 133px;
+    height: 40px;
+    background-color:transparent;
+    border: none;
+    color: white;
+    box-shadow: black;
+    font-size: 16px;
+    font-weight: 400;  
+}
